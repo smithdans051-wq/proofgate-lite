@@ -4,6 +4,8 @@ One PreToolUse hook that stops the expensive shell mistakes an AI coding agent m
 `rm -rf` of the wrong directory, force-pushes over `main`, `DROP TABLE`, `curl … | sh`,
 deleting `.env` or `.ssh`, and the obfuscated versions (`$(which rm) -rf /`, `bash -c "rm -rf /"`).
 
+![Proofgate demo: a blocked rm -rf, a blocked unverified 'done' claim, then a verified turn and its receipt](media/demo.gif)
+
 It is tested against **571 labelled commands** in `tests/bash_corpus.jsonl` — every command with the
 decision it must get (`deny`, `ask`, or `allow`). Run the benchmark yourself:
 
